@@ -344,6 +344,7 @@ file copy $SOURCE/images $BUILD/
 file copy $SOURCE/documents $BUILD/
 file copy $SOURCE/styles $BUILD/
 file copy $SOURCE/scripts $BUILD/
+file copy $SOURCE/pgp.txt $BUILD/
 
 # Apply for a category at girl.technology.
 file mkdir $BUILD/.well-known/
